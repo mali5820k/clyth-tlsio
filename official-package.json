@@ -1,0 +1,6 @@
+{
+  "repository": "https://github.com/mali5820k/clyth-tlsio",
+  "repositoryName": "clyth-tlsio",
+  "scope": "TLS client over caller-supplied stream or socket owners.",
+  "status": "experimental"
+}
